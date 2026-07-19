@@ -3,9 +3,9 @@ package route
 import (
 	"context"
 
-	"github.com/Gautam2920/galli-agent/backend/internal/decisionengine/models"
-	"github.com/Gautam2920/galli-agent/backend/internal/location"
-	"github.com/Gautam2920/galli-agent/backend/internal/spatial/routing"
+	"github.com/Puskin10/Galli-Agent/backend/internal/decisionengine/models"
+	"github.com/Puskin10/Galli-Agent/backend/internal/location"
+	"github.com/Puskin10/Galli-Agent/backend/internal/spatial/routing"
 )
 
 type Tool struct {

@@ -8,7 +8,7 @@ import (
 	"net/url"
 	"time"
 
-	"github.com/Gautam2920/galli-agent/backend/internal/location"
+	"github.com/Puskin10/Galli-Agent/backend/internal/location"
 )
 
 type OpenWeatherProvider struct {

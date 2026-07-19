@@ -3,10 +3,10 @@ package fulfillment
 import (
 	"errors"
 
-	"github.com/Gautam2920/galli-agent/backend/internal/decisionengine/models"
-	"github.com/Gautam2920/galli-agent/backend/internal/delivery"
-	fulfillmentdomain "github.com/Gautam2920/galli-agent/backend/internal/fulfillment"
-	"github.com/Gautam2920/galli-agent/backend/internal/geo"
+	"github.com/Puskin10/Galli-Agent/backend/internal/decisionengine/models"
+	"github.com/Puskin10/Galli-Agent/backend/internal/delivery"
+	fulfillmentdomain "github.com/Puskin10/Galli-Agent/backend/internal/fulfillment"
+	"github.com/Puskin10/Galli-Agent/backend/internal/geo"
 )
 
 type Tool struct {

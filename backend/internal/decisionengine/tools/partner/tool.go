@@ -3,8 +3,8 @@ package partner
 import (
 	"sort"
 
-	"github.com/Gautam2920/galli-agent/backend/internal/decisionengine/models"
-	"github.com/Gautam2920/galli-agent/backend/internal/partner"
+	"github.com/Puskin10/Galli-Agent/backend/internal/decisionengine/models"
+	"github.com/Puskin10/Galli-Agent/backend/internal/partner"
 )
 
 type Tool struct {

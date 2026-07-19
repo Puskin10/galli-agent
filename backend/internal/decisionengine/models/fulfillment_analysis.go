@@ -1,6 +1,6 @@
 package models
 
-import fulfillment "github.com/Gautam2920/galli-agent/backend/internal/fulfillment"
+import fulfillment "github.com/Puskin10/Galli-Agent/backend/internal/fulfillment"
 
 type FulfillmentAnalysis struct {
 	SelectedCandidate fulfillment.Candidate

@@ -4,9 +4,9 @@ import (
 	"log"
 	"net/http"
 
-	"github.com/Gautam2920/galli-agent/backend/config"
-	"github.com/Gautam2920/galli-agent/backend/internal/api/router"
-	"github.com/Gautam2920/galli-agent/backend/internal/app"
+	"github.com/Puskin10/Galli-Agent/backend/config"
+	"github.com/Puskin10/Galli-Agent/backend/internal/api/router"
+	"github.com/Puskin10/Galli-Agent/backend/internal/app"
 )
 
 func main() {

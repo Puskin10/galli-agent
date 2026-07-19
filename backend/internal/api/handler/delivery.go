@@ -5,11 +5,11 @@ import (
 	"encoding/json"
 	"net/http"
 
-	"github.com/Gautam2920/galli-agent/backend/internal/api/dto"
-	"github.com/Gautam2920/galli-agent/backend/internal/api/mapper"
-	"github.com/Gautam2920/galli-agent/backend/internal/app"
-	"github.com/Gautam2920/galli-agent/backend/internal/delivery"
-	"github.com/Gautam2920/galli-agent/backend/internal/location"
+	"github.com/Puskin10/Galli-Agent/backend/internal/api/dto"
+	"github.com/Puskin10/Galli-Agent/backend/internal/api/mapper"
+	"github.com/Puskin10/Galli-Agent/backend/internal/app"
+	"github.com/Puskin10/Galli-Agent/backend/internal/delivery"
+	"github.com/Puskin10/Galli-Agent/backend/internal/location"
 )
 
 type DeliveryHandler struct {

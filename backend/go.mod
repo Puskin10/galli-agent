@@ -1,4 +1,4 @@
-module github.com/Gautam2920/galli-agent/backend
+module github.com/Puskin10/Galli-Agent/backend
 
 go 1.26.5
 

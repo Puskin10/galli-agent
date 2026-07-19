@@ -1,7 +1,7 @@
 package sampling
 
 import (
-	"github.com/Gautam2920/galli-agent/backend/internal/spatial/routing"
+	"github.com/Puskin10/Galli-Agent/backend/internal/spatial/routing"
 )
 
 const DefaultSampleCount = 10

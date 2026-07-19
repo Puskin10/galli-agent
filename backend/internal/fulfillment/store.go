@@ -1,6 +1,6 @@
 package fulfillment
 
-import "github.com/Gautam2920/galli-agent/backend/internal/location"
+import "github.com/Puskin10/Galli-Agent/backend/internal/location"
 
 type Store struct {
 	ID             string

@@ -3,9 +3,9 @@ package weather
 import (
 	"context"
 
-	"github.com/Gautam2920/galli-agent/backend/internal/decisionengine/models"
-	"github.com/Gautam2920/galli-agent/backend/internal/location"
-	weatherdomain "github.com/Gautam2920/galli-agent/backend/internal/weather"
+	"github.com/Puskin10/Galli-Agent/backend/internal/decisionengine/models"
+	"github.com/Puskin10/Galli-Agent/backend/internal/location"
+	weatherdomain "github.com/Puskin10/Galli-Agent/backend/internal/weather"
 )
 
 type Tool struct {

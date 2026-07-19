@@ -1,9 +1,9 @@
 package partner
 
 import (
-	framework "github.com/Gautam2920/galli-agent/backend/internal/decisionengine/framework"
-	partnertool "github.com/Gautam2920/galli-agent/backend/internal/decisionengine/tools/partner"
-	"github.com/Gautam2920/galli-agent/backend/internal/logger"
+	framework "github.com/Puskin10/Galli-Agent/backend/internal/decisionengine/framework"
+	partnertool "github.com/Puskin10/Galli-Agent/backend/internal/decisionengine/tools/partner"
+	"github.com/Puskin10/Galli-Agent/backend/internal/logger"
 )
 
 type PartnerAgent struct {

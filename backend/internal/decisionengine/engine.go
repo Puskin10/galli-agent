@@ -1,8 +1,8 @@
 package decisionengine
 
 import (
-	"github.com/Gautam2920/galli-agent/backend/internal/decisionengine/framework"
-	"github.com/Gautam2920/galli-agent/backend/internal/logger"
+	"github.com/Puskin10/Galli-Agent/backend/internal/decisionengine/framework"
+	"github.com/Puskin10/Galli-Agent/backend/internal/logger"
 )
 
 type Engine struct {

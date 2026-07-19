@@ -3,9 +3,9 @@ package traffic
 import (
 	"fmt"
 
-	framework "github.com/Gautam2920/galli-agent/backend/internal/decisionengine/framework"
-	traffictool "github.com/Gautam2920/galli-agent/backend/internal/decisionengine/tools/traffic"
-	"github.com/Gautam2920/galli-agent/backend/internal/logger"
+	framework "github.com/Puskin10/Galli-Agent/backend/internal/decisionengine/framework"
+	traffictool "github.com/Puskin10/Galli-Agent/backend/internal/decisionengine/tools/traffic"
+	"github.com/Puskin10/Galli-Agent/backend/internal/logger"
 )
 
 type TrafficAgent struct {

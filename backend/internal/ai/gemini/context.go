@@ -1,6 +1,6 @@
 package gemini
 
-import "github.com/Gautam2920/galli-agent/backend/internal/decisionengine/models"
+import "github.com/Puskin10/Galli-Agent/backend/internal/decisionengine/models"
 
 type Context struct {
 	Report             models.DeliveryIntelligenceReport

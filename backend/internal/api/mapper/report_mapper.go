@@ -1,8 +1,8 @@
 package mapper
 
 import (
-	"github.com/Gautam2920/galli-agent/backend/internal/api/dto"
-	"github.com/Gautam2920/galli-agent/backend/internal/app"
+	"github.com/Puskin10/Galli-Agent/backend/internal/api/dto"
+	"github.com/Puskin10/Galli-Agent/backend/internal/app"
 )
 
 func ToAnalyseDeliveryResponse(

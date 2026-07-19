@@ -3,8 +3,8 @@ package framework
 import (
 	"context"
 
-	"github.com/Gautam2920/galli-agent/backend/internal/decisionengine/models"
-	"github.com/Gautam2920/galli-agent/backend/internal/delivery"
+	"github.com/Puskin10/Galli-Agent/backend/internal/decisionengine/models"
+	"github.com/Puskin10/Galli-Agent/backend/internal/delivery"
 )
 
 type AgentContext struct {

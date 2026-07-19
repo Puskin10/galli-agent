@@ -3,7 +3,7 @@ package risk
 import (
 	"fmt"
 
-	"github.com/Gautam2920/galli-agent/backend/internal/decisionengine/models"
+	"github.com/Puskin10/Galli-Agent/backend/internal/decisionengine/models"
 )
 
 const (

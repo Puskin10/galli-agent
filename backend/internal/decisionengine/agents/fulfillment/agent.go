@@ -3,9 +3,9 @@ package fulfillment
 import (
 	"fmt"
 
-	framework "github.com/Gautam2920/galli-agent/backend/internal/decisionengine/framework"
-	fulfillmenttool "github.com/Gautam2920/galli-agent/backend/internal/decisionengine/tools/fulfillment"
-	"github.com/Gautam2920/galli-agent/backend/internal/logger"
+	framework "github.com/Puskin10/Galli-Agent/backend/internal/decisionengine/framework"
+	fulfillmenttool "github.com/Puskin10/Galli-Agent/backend/internal/decisionengine/tools/fulfillment"
+	"github.com/Puskin10/Galli-Agent/backend/internal/logger"
 )
 
 type Agent struct {

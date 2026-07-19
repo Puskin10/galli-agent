@@ -1,6 +1,6 @@
 package models
 
-import "github.com/Gautam2920/galli-agent/backend/internal/weather"
+import "github.com/Puskin10/Galli-Agent/backend/internal/weather"
 
 type WeatherAnalysis struct {
 	Weather         weather.CurrentWeather

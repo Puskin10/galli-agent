@@ -5,8 +5,8 @@ import (
 
 	"github.com/go-chi/chi/v5"
 
-	"github.com/Gautam2920/galli-agent/backend/internal/api/handler"
-	"github.com/Gautam2920/galli-agent/backend/internal/app"
+	"github.com/Puskin10/Galli-Agent/backend/internal/api/handler"
+	"github.com/Puskin10/Galli-Agent/backend/internal/app"
 )
 
 func New(

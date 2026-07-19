@@ -3,10 +3,10 @@ package traffic
 import (
 	"fmt"
 
-	framework "github.com/Gautam2920/galli-agent/backend/internal/decisionengine/framework"
-	"github.com/Gautam2920/galli-agent/backend/internal/decisionengine/models"
-	"github.com/Gautam2920/galli-agent/backend/internal/spatial/sampling"
-	trafficdomain "github.com/Gautam2920/galli-agent/backend/internal/traffic"
+	framework "github.com/Puskin10/Galli-Agent/backend/internal/decisionengine/framework"
+	"github.com/Puskin10/Galli-Agent/backend/internal/decisionengine/models"
+	"github.com/Puskin10/Galli-Agent/backend/internal/spatial/sampling"
+	trafficdomain "github.com/Puskin10/Galli-Agent/backend/internal/traffic"
 )
 
 type Tool struct {
