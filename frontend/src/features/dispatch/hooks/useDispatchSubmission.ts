@@ -1,4 +1,4 @@
-import axios from 'axios';
+import api from "../../../api/client";
 import { useDispatchStore } from '../store/dispatchStore';
 import type { DispatchRequest, AnalyseDeliveryResponse } from '../types';
 import { dispatchStorage } from '../services/dispatchStorage';
@@ -23,7 +23,7 @@ export function useDispatchSubmission() {
         },
       };
 
-      const response = await axios.post<AnalyseDeliveryResponse>(
+      const response = await api.post<AnalyseDeliveryResponse>(
         '/api/v1/delivery/analyse',
         payload
       );

@@ -3,6 +3,7 @@ package main
 import (
 	"log"
 	"net/http"
+	"os"
 
 	"github.com/Puskin10/Galli-Agent/backend/config"
 	"github.com/Puskin10/Galli-Agent/backend/internal/api/router"
@@ -10,15 +11,21 @@ import (
 )
 
 func main() {
-
 	cfg := config.Load()
 
 	application := app.New(cfg)
 
-	log.Println("Server started on :8080")
+	port := os.Getenv("PORT")
+	if port == "" {
+		port = "8080"
+	}
+
+	addr := ":" + port
+
+	log.Printf("Server started on %s", addr)
 
 	err := http.ListenAndServe(
-		":8080",
+		addr,
 		router.New(application),
 	)
 
